@@ -26,7 +26,7 @@ Serpent Arms is an weapon mod focused around Ballistics, primarily Gauss-technol
 Serpent Arms provides an alternate option to handling shielded opponents and prefers to supply highly accurate kinetic weapons that happily cleave through armoured plates at long range.
 
 * [Main Page](https://github.com/LordKreeg/KreegWeaponModding/wiki/Serpent-Arms-Main-Page)
-* Steam Collection
+* [Steam Collection](https://steamcommunity.com/sharedfiles/filedetails/?id=2531892932)
 * Trailer
 
 "It is an ever evolving arms market, and we aim to be at the top"
