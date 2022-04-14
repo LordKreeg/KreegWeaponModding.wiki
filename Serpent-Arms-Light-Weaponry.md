@@ -42,7 +42,7 @@ Providing an advanced alternate to the Cesis-IIC, the G-16 is built around a dyn
 
 ***
 
-![](https://github.com/LordKreeg/KreegWeaponModding/blob/main/Wiki/SerpentArms/SerpentArms_Gauss_AntiArmour_I.png)
+![](https://github.com/LordKreeg/KreegWeaponModding/blob/main/Wiki/SerpentArms/SerpentArms_Gauss_AntiArmour_mkII.png)
 # Gauss Anti-Armour Pattern Ceis-II
 The Ceis-II provides an heavier variant that amplifies the firepower by introducing an additional gauss-rail system.
 * 3x4x3
