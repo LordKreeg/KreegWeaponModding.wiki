@@ -41,3 +41,18 @@ Providing an advanced alternate to the Cesis-IIC, the G-16 is built around a dyn
 * (Light Gauss) 800 Damage, 1x HeavyArmor, 1.0x LightArmour, 1.0x Structure, 2.0 Shield, 40% ShieldPen, Kinetic-Type, 5km\s, 3km , 25 Heat per Shot
 
 ***
+
+![](https://github.com/LordKreeg/KreegWeaponModding/blob/main/Wiki/SerpentArms/SerpentArms_Gauss_AntiArmour_I.png)
+# Gauss Anti-Armour Pattern Ceis-II
+The Ceis-II provides an heavier variant that amplifies the firepower by introducing an additional gauss-rail system.
+* 3x4x3
+* 1x Conveyor , Underside Center
+* Twin-Barrel
+* 3km Targeting Range, 0m Min Range, 360 Degree Rotation, 90 Degree Elevation
+* 120-Magazine Size (Light Gauss), 30s Reload
+* 400 ROF , 1s Pause per 10 Shots
+* 10 Heat per Shot, 100 Heat Cap, 10\s Cooling
+* (Light Gauss) 500 Damage, 0.75x HeavyArmor, 1.0x LightArmour, 1.0x Structure, 2.0 Shield, 25% ShieldPen, Kinetic-Type, 3.5km\s, 3km
+
+
+***
