@@ -35,6 +35,22 @@ Notable Weapons
 
 ***
 
+**Main Branches**
+* Main Release (available, Rework in Progress)
+* Heavy Metal I (available, Rework in Progress)
+* Heavy Metal II
+* Missile Storm I (available, Rework in Progress)
+* Missile Storm II
+* Destroyer Program
+* Ironbreaker
+* Lords of War (Demo available, Rebuild in Progress)
+* Bombs Away (available, Rework in Progress)
+* Wall of Steel
+
+
+
+***
+
 
 
 # Serpent Arms Lore
