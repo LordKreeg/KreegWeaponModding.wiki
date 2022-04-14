@@ -3,7 +3,7 @@
 
 Serpent Arms is an weapon mod focused around Ballistics, primarily Gauss-technology and is part of the Corporate-War series.
 
-* Steam Collection
+* [Steam Collection](https://steamcommunity.com/sharedfiles/filedetails/?id=2531892932)
 * Trailer
 
 "It is an ever evolving arms market, and we aim to be at the top"
