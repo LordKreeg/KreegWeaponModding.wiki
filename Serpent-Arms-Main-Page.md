@@ -17,6 +17,7 @@ This mechanic allows their projectiles typically to partially bypass shields, al
 ## Weaponry Available
 
 * [Light Armaments Main Page](https://github.com/LordKreeg/KreegWeaponModding/wiki/Serpent-Arms-Light-Weaponry)
+* [Medium Armaments Main Page](https://github.com/LordKreeg/KreegWeaponModding/wiki/Serpent-Arms-Medium-Weaponry)
 
 Notable Weapons
 * [Gauss Anti-Armour Pattern Ceis-I](https://github.com/LordKreeg/KreegWeaponModding/wiki/Serpent-Arms-Light-Weaponry#gauss-anti-armour-pattern-ceis-i)
