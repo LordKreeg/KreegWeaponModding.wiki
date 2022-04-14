@@ -15,12 +15,18 @@ This mechanic allows their projectiles typically to partially bypass shields, al
 
 
 ## Weaponry Available
-* Gauss Anti-Armour Pattern Ceis-I
-* Gauss Anti-Armour Pattern G-16
+
+* [Light Armaments Main Page](https://github.com/LordKreeg/KreegWeaponModding/wiki/Serpent-Arms-Light-Weaponry)
+
+Notable Weapons
+* [Gauss Anti-Armour Pattern Ceis-I](https://github.com/LordKreeg/KreegWeaponModding/wiki/Serpent-Arms-Light-Weaponry#gauss-anti-armour-pattern-ceis-i)
+* [Gauss Anti-Armour Pattern G-16](https://github.com/LordKreeg/KreegWeaponModding/wiki/Serpent-Arms-Light-Weaponry#gauss-anti-armour-pattern-g-16)
 * Gauss Anti-Armour Pattern Ceis-II
+
 * Gauss Extended-Range Pattern Reaper-I
 * Gauss Extended-Range Pattern Reaper-II
 * Gauss Extended-Range Pattern Reaper-III
+
 * Launcher Grimlock-I
 * Launcher Grimlock-II
 * **Incomplete**
