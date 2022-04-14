@@ -5,6 +5,7 @@ The Light Armament, for Serpent Arms
 **Gauss-Based**
 * [Gauss Anti-Armour Pattern Ceis-I](https://github.com/LordKreeg/KreegWeaponModding/wiki/Serpent-Arms-Light-Weaponry#gauss-anti-armour-pattern-ceis-i)
 * [Gauss Anti-Armour Pattern G-16](https://github.com/LordKreeg/KreegWeaponModding/wiki/Serpent-Arms-Light-Weaponry#gauss-anti-armour-pattern-g-16)
+* [Gauss Anti-Armour Pattern Ceis-II](https://github.com/LordKreeg/KreegWeaponModding/wiki/Serpent-Arms-Light-Weaponry#gauss-anti-armour-pattern-ceis-ii)
 
 **Launcher-Based**
 
