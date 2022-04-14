@@ -1,6 +1,6 @@
 ![](https://github.com/LordKreeg/KreegWeaponModding/blob/main/Wiki/SerpentArms/Wiki_Headers_SerpentArms.png)
 
-The Light Armament, for Serpent Arms
+The Light Armament, for Serpent Arms containing primarily anti-missile systems, light missiles, and several gauss emplacements.
 
 **Gauss-Based**
 * [Gauss Anti-Armour Pattern Ceis-I](https://github.com/LordKreeg/KreegWeaponModding/wiki/Serpent-Arms-Light-Weaponry#gauss-anti-armour-pattern-ceis-i)
